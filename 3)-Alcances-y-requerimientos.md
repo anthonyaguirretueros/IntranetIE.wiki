@@ -1,4 +1,4 @@
-Siendo una iniciativa open sourcer IntranetIE está sujeta a cambios no listados en el presente documento, por lo que este, tendrá diversos cambios a lo largo de su desarrollo.
+Siendo una iniciativa open source IntranetIE está sujeta a cambios no listados en el presente documento, por lo que este, tendrá diversos cambios a lo largo de su desarrollo.
 Como toda herramienta, deberá contar con características básicas, las cuales se pretenden listar a continuación:
 
 Login y recuperación de la cuenta de usuario, los usuarios están determinados por el perfil, el cual rige las reglas de acceso al sistema.
