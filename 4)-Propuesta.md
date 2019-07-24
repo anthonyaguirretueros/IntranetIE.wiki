@@ -19,7 +19,7 @@ En primera etapa se proponen los siguientes **módulos** para el rol **Administr
 * Rendimiento escolar: se gestiona la generación de gráficos de rendimiento en base a promedios generales de un curso, materia y/o jornada. 
 
 
-
+![](https://subefotos.com/ver/?c2e170fd380d2ad8aceab0bdea55e738o.jpg)
 
 
 
