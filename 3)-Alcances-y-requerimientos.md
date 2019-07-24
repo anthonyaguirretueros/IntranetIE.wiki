@@ -5,14 +5,24 @@ Descripción de los Perfiles:
   Estudiantes: Usuario privilegiado puede agregar, editar, eliminar, imprimir y exportar.
 
 Además, debe contar con elementos clave que lo conformen tales cómo:  
-  Ciclos: Son los ciclos escolares que serán base fundamental para determinar las fechas de acceso al portal tanto de alumnos como de profesores y tutores.
+Perfil: EL Usuario privilegiado puede editar, ver y cambiar contraseñas, así mismo el admin podrá acceder al de cualqueir usuario de menor perfíl, aquí podrá determinar a qué puede acceder cada usuario por lo que se requiere de un módulo complejo de gestión de seguridad.
+
+Ciclos: Son los ciclos escolares que serán base fundamental para determinar las fechas de acceso al portal tanto de alumnos como de profesores y tutores.
+
 Asignaturas: Catálogo de cursos que deberán ser asignados a cada profesor así mismo, los estudiantes se podrán inscribir a estos.
+
 Calificaciones: UI donde el profesor podrá ingresar las calificaciones de los alumnos inscritos a las diferentes Asignaturas.
+
 Asistencia: UI donde el profesor podrá pasar lista al alumnado, así mismo el tutor podrá acceder a ver la asistencia de los alumnos.
+
 Credenciales: El sistema podrá crear la credencia la cual se imprimirá en PDF dando opción de una en una o por lotes, sólo el usuario privilegiado puede imprimir credenciales.
+
 Certificados: Usuario privilegiado puede imprimir certificados que avalen cada curso o asignatura.
+
 Pagos: Módulo donde se podrán capturar los pagos de los alumnos, este módulo debe contemplar el pago único por ciclo escolar y/o el pago por mensualidad.
+
 Idiomas: Usuario privilegiado puede agregar, editar, eliminar, exportar, habilitar y deshabilitar idiomas.
 Configuración: Usuario privilegiado puede editar la información de datos generales de la escuela, cliclo escolar, gestión de admisión, gestión de cuentas de usuario, idioma y moneda, gestión de los perfiles de usuario, logotipos o imagen institucional de la escuela.
-Perfil: EL Usuario privilegiado puede editar, ver y cambiar contraseñas, así mismo el admin podrá acceder al de cualqueir usuario de menor perfíl, aquí podrá determinar a qué puede acceder cada usuario por lo que se requiere de un módulo complejo de gestión de seguridad.
+
+
 Necesitamos además politicas de privacidad y terminos y condiciones para cada escuela.
