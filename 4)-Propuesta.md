@@ -18,7 +18,7 @@ En primera etapa se proponen los siguientes **módulos** para el rol **Administr
 
 * Rendimiento escolar: se gestiona la generación de gráficos de rendimiento en base a promedios generales de un curso, materia y/o jornada. 
 
-
+![](https://inacapmailcl-my.sharepoint.com/:i:/g/personal/caterin_morales_inacapmail_cl/ET6VPIUVoZ9Pk_cJ_a65rNMBQDr5djvH7TpQuA_k2G1PLQ?e=8WSYgg)
 
 
 
