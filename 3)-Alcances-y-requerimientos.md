@@ -26,4 +26,4 @@ Idiomas: Usuario privilegiado puede agregar, editar, eliminar, exportar, habilit
 Configuración: Usuario privilegiado puede editar la información de datos generales de la escuela, cliclo escolar, gestión de admisión, gestión de cuentas de usuario, idioma y moneda, gestión de los perfiles de usuario, logotipos o imagen institucional de la escuela.
 
 
-Necesitamos además politicas de privacidad y terminos y condiciones para cada escuela.
+Necesitamos además, un módulo para colocar la declaración de acceso privacidad y uso de la información, así como los terminos y condiciones para cada escuela.
