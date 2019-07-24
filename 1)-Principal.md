@@ -6,6 +6,8 @@ Plantilla BootStrap adminlte,
 Base de datos MySQL
 
 ¿Cómo usarlo?
-Descargue o clone el repositorio desde https://github.com/anthonyaguirretueros/IntranetIE, modifique y personalice el archivo:
+Descargue o clone el repositorio desde https://github.com/anthonyaguirretueros/IntranetIE, modifique y personalice los archivos:
+
 application/config/config.php
+
 application/config/database.php
