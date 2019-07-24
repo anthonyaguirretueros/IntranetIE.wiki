@@ -33,6 +33,7 @@ Además, debe contar con **elementos clave** que lo conformen tales cómo:
 8. Pagos: Módulo donde se podrán capturar los pagos de los alumnos, este módulo debe contemplar el pago único por ciclo escolar y/o el pago por mensualidad.
 
 9. Idiomas: Usuario privilegiado puede agregar, editar, eliminar, exportar, habilitar y deshabilitar idiomas.
+
 10. Configuración: Usuario privilegiado puede editar la información de datos generales de la escuela, cliclo escolar, gestión de admisión, gestión de cuentas de usuario, idioma y moneda, gestión de los perfiles de usuario, logotipos o imagen institucional de la escuela.
 
 11. Necesitamos además, un módulo para colocar la declaración de acceso privacidad y uso de la información, así como los terminos y condiciones para cada escuela.
