@@ -20,7 +20,7 @@ Perfil: EL Usuario privilegiado puede editar, ver y cambiar contraseñas, así m
 
 Ciclos: Son los ciclos escolares que serán base fundamental para determinar las fechas de acceso al portal tanto de alumnos como de profesores y tutores.
 
-Asignaturas: Catálogo de cursos que deberán ser asignados a cada profesor así mismo, los estudiantes se podrán inscribir a estos.
+Asignaturas: Catálogo de asignaturas que deberán ser asignados a cada profesor así mismo, los estudiantes se podrán inscribir a estos.
 
 Calificaciones: UI donde el profesor podrá ingresar las calificaciones de los alumnos inscritos a las diferentes Asignaturas.
 
