@@ -5,6 +5,7 @@ Descripción de los Perfiles:
   Estudiantes: Usuario privilegiado puede agregar, editar, eliminar, imprimir y exportar.
 
 Además, debe contar con elementos clave que lo conformen tales cómo:  
+
 Perfil: EL Usuario privilegiado puede editar, ver y cambiar contraseñas, así mismo el admin podrá acceder al de cualqueir usuario de menor perfíl, aquí podrá determinar a qué puede acceder cada usuario por lo que se requiere de un módulo complejo de gestión de seguridad.
 
 Ciclos: Son los ciclos escolares que serán base fundamental para determinar las fechas de acceso al portal tanto de alumnos como de profesores y tutores.
