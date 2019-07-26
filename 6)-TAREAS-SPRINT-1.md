@@ -1,0 +1,1 @@
+A continuación se describirán las tareas que se especifican en la plataforma de "trello" para el SPRINT número 1:
