@@ -3,7 +3,7 @@
 1. Clonar el proyecto
 1. Ejecutar el comando `composer install`
 1. Ejecutar el comando `cp ./env.example ./env`
-1. Ejecutar el comando `php index.php migrate version #` Donde # es el número de la versión de nuestro archivo de migración.
+1. Importar en la base de datos el script que se encuentra en la carpeta `bd`.
 1. Abrir el navegador en https://localhost/IntranetIE/ 
 
 # Inicio de sesión
