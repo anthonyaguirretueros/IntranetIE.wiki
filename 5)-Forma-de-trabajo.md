@@ -5,4 +5,4 @@ La toma y desarrollo de tareas se regirán bajo las siguientes reglas:
 1. Las tareas pueden ser requeridas por uno o mas miembros del equipo según sea necesario.
 2. No se pueden tomar tareas del sprint 2 sin finalizar las tareas asociadas al sprint 1.
 3. Cuando tomen tareas deben modificar los miembros responsables, para así tener claridad de responsables.
-4. Por cada tarea se debe crear un **issues** en **GITHUB**
+4. Por cada tarea de desarrollo se debe crear un **issues** en **GITHUB**
